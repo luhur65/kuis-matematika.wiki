@@ -19,12 +19,15 @@ Dan masih banyak lagi ....
 
 1. `User` Menginputkan nama terlebih dahulu 
 2. Kemudian `User` Memilih tingkat Kesulitan Permainan Kuis 
+
 {
 
 **MUDAH**, **Sedang**, **Sulit**
 
 }
+
 3. `User` Menjawab soal yg diberikan `Comp` Secara acak . Jumlah Soal Tergantung dari ` User` Memilih tingkat permainan kuis : 
+
 {
 
 10 Soal Tingkat Mudah 
@@ -32,7 +35,9 @@ Dan masih banyak lagi ....
 25 Soal Tingkat Sulit 
 
 }
+
 4. Pada permainan kuis ini , jika `User` Menjawab benar Maka akan memperoleh skor berdasarkan tingkat permainan kuis 
+
 {
 
 **Tingkat Mudah**
